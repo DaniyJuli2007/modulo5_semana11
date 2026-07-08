@@ -1,0 +1,25 @@
+**Entidad: Reporte**
+
+**Campos principales:**
+
+* id
+* titulo
+* descripcion
+* ubicacion
+* fecha
+* estado
+
+**Propósito:**
+Guardar los reportes de incidencias realizados por los ciudadanos para facilitar su registro, consulta y seguimiento.
+
+**Entidad: Usuario**
+
+**Campos principales:**
+
+* id
+* nombre
+* correo
+* rol
+
+**Propósito:**
+Almacenar la información básica de los usuarios de la plataforma para identificar a quienes registran, revisan o administran los reportes.

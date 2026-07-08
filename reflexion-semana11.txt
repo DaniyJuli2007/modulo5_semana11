@@ -1,0 +1,8 @@
+Una plataforma de participación ciudadana necesita una base de datos para almacenar de forma organizada 
+la información de las causas, los usuarios y los apoyos registrados. La autenticación de usuarios permite 
+verificar la identidad de cada persona antes de darle acceso a funciones específicas. Esto ayuda a evitar 
+el uso indebido de la plataforma y mejora la confianza de los participantes. Además, proteger la información 
+es fundamental para resguardar los datos personales y prevenir accesos no autorizados. También garantiza 
+que la información registrada no sea modificada o eliminada por personas ajenas. Estas medidas fortalecen 
+la seguridad y la transparencia del sistema. Como resultado, la comunidad puede participar con mayor confianza 
+y el proceso de seguimiento de las causas es más seguro y eficiente.
